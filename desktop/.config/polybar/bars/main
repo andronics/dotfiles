@@ -2,7 +2,7 @@
 inherit = bar/base
 bottom = true
 
-modules-left = menu-power menu-lock printer scanner menu-screenshot tessera spacer-corner-rb menu-settings menu-theme menu-vpn  spacer-corner-lt  run_gui
+modules-left = menu-power menu-lock printer scanner menu-screenshot spacer-corner-rb menu-settings menu-theme menu-vpn  spacer-corner-lt  run_gui
 modules-center = desk
 modules-right = crew spacer-corner-rt player-chips player-capsule output-capsule spacer-corner-lb bluetooth-status sys-time sys-date
 
